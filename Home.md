@@ -1,6 +1,6 @@
 Welcome to the Knightmare wiki!
 
-This game is simple in design, however was in exercise for me in doing a game like this. 
+This game is simple in design, being mainly an exercise for me in doing a game like this. 
 It uses only C++, OpenGL, and some other helpful downloaded libraries (such as glm math).
 
 Many things went overboard in being general enough to extend, such as actions, characters, and enemies.
