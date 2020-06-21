@@ -5,3 +5,6 @@ It uses only C++, OpenGL, and some other helpful downloaded libraries (such as g
 
 Many things went overboard in being general enough to extend, such as actions, characters, and enemies.
 Pictures will hopefully be added soon to this wiki, as well as documentation on the class structure.
+
+Please note that the foundation of the game was built following along the tutorial located here:
+[OpenGL 2D Game Tutorial](https://learnopengl.com/In-Practice/2D-Game/Breakout)
