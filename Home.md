@@ -1,1 +1,1 @@
-Welcome to the Knightmare wiki!
+Welcome to the Knightmare wiki! This is where I will outline the general design of my project. Please note that it is still very much a work in progress. As I explain in the Overview page, this was done as a learning experience and as such was not held to a professional standard. 
