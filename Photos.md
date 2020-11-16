@@ -1,0 +1,1 @@
+Here I will copy some pictures I have taken of the game to give a sense of what it is.
