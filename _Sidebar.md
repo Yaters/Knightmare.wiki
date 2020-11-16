@@ -1,4 +1,4 @@
-# Menu (thank you very much Stack Overflow https://stackoverflow.com/questions/9239588/toc-or-sidebar-in-github-wiki)
+# Wiki
 * [Home][home]
 * [Overview][overview]
 * [Controls][controls]
