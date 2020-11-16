@@ -1,7 +1,11 @@
 This game works using WASD controls, that is:
+
 W=forwards
+
 A=left
+
 S=backwards
+
 D=right
 
 The cursor can be used to control the direction of the player, and clicking buttons is as simple as left clicking the cursor. Outside of the battle, pressing escape will close the application. During the battle, pressing escape will instead pause the game and give you the option to either resume or return to the title screen.
